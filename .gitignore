@@ -1,2 +1,34 @@
 # Ignore the Git Cheat Sheet
 git-cheat-sheet-education.pdf 
+
+# Data and generated outputs
+*.csv
+*.tsv
+*.xlsx
+*.pdf
+*.png
+*.jpg
+*.html
+# This will ignore all of the file that end witht the previously mentioned.
+# * means that all the file with ... the following ending 
+
+# Python temporary files
+__pycache__/
+*.pyc
+# the code ignore the directory name pycache and create one automatically when you run the code 
+# the * .pyc ignore any complied python bytecode ending in .pyc
+
+# Virtual environment (uv)
+.venv/
+# it ignores the folder .venv 
+
+# Editor / OS files
+.DS_Store 
+# typical for macOS!
+.vscode/
+# ignore the .vscode directory. 
+# This prevents your local VS Code settings from being committed 
+
+
+# Note that .gitignore does not delete anything. It only tells Git what to not track.
+# Note that file already added to git before introducing this file, remain on Git. If you want to stop tracking it: git rm --cached report.pdf
