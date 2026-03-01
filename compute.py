@@ -1,2 +1,2 @@
-result = 10 - 4 
+result = 2 * 3
 print(result)
