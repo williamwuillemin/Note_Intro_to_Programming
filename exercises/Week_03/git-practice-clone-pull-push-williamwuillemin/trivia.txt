@@ -1,0 +1,33 @@
+Learning Remotes in Git
+================================
+
+Answer Questions A, B, and C below, then push your answers.
+
+Question A 🌭: How many grams for an OLMA-Bratwurst?
+Answer: [50gram.]
+
+Question B 💻: Who created Git?
+Answer: [Linus sth - creator of Linux]
+
+Question C 🔮: What percentage of Western Europeans believe in astrology?
+Answer: [20%]
+
+
+================================================================================
+CORRECT ANSWERS
+================================================================================
+
+Question A 🌭: How many grams for an OLMA-Bratwurst?
+Correct Answer: 160 Gramm
+Source: https://olmapedia.ch/genussmesse/bratwurst/
+
+Question B 💻: Who created Git?
+Correct Answer: Linus Torvalds
+Source: https://en.wikipedia.org/wiki/Git
+
+Question C 🔮: What percentage of Western Europeans believe in astrology?
+Correct Answer: 23 percent (median)
+Source: https://www.pewresearch.org/religion/2018/05/29/attitudes-toward-spirituality-and-religion/
+
+
+================================================================================
